@@ -1,0 +1,352 @@
+{
+  "mod_elements": [
+    {
+      "name": "CosmeticTable",
+      "type": "block",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cosmetic_table",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/decoratio/models/block/cosmetic_table.json",
+          "src/main/java/net/mcreator/decoratio/block/entity/CosmeticTableBlockEntity.java",
+          "src/main/resources/data/decoratio/loot_tables/blocks/cosmetic_table.json",
+          "src/main/resources/assets/decoratio/blockstates/cosmetic_table.json",
+          "src/main/java/net/mcreator/decoratio/block/CosmeticTableBlock.java",
+          "src/main/resources/assets/decoratio/models/item/cosmetic_table.json"
+        ]
+      }
+    },
+    {
+      "name": "CosmeticTableGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cosmetic_table_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/world/inventory/CosmeticTableGUIMenu.java",
+          "src/main/java/net/mcreator/decoratio/network/CosmeticTableGUISlotMessage.java",
+          "src/main/java/net/mcreator/decoratio/client/gui/CosmeticTableGUIScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "CosmeticGUIUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cosmetic_gui_update",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/procedures/CosmeticGUIUpdateProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AppearenceSmither",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "appearence_smither",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/item/AppearenceSmitherItem.java",
+          "src/main/resources/assets/decoratio/models/item/appearence_smither.json"
+        ]
+      }
+    },
+    {
+      "name": "AppearenceAlchemist",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "appearence_alchemist",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/item/AppearenceAlchemistItem.java",
+          "src/main/resources/assets/decoratio/models/item/appearence_alchemist.json"
+        ]
+      }
+    },
+    {
+      "name": "AppearenceEnchanter",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "appearence_enchanter",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/decoratio/models/item/appearence_enchanter.json",
+          "src/main/java/net/mcreator/decoratio/item/AppearenceEnchanterItem.java"
+        ]
+      }
+    },
+    {
+      "name": "AppearenceBurn",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "appearence_burn",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/item/AppearenceBurnItem.java",
+          "src/main/resources/assets/decoratio/models/item/appearence_burn.json"
+        ]
+      }
+    },
+    {
+      "name": "AppearencePoison",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "appearence_poison",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/item/AppearencePoisonItem.java",
+          "src/main/resources/assets/decoratio/models/item/appearence_poison.json"
+        ]
+      }
+    },
+    {
+      "name": "ClearSlots",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clear_slots",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/procedures/ClearSlotsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "guistate",
+            "type": "map"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CosmeticTableRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cosmetic_table_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/decoratio/recipes/cosmetic_table_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AppearenceShadow",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "appearence_shadow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/item/AppearenceShadowItem.java",
+          "src/main/resources/assets/decoratio/models/item/appearence_shadow.json"
+        ]
+      }
+    },
+    {
+      "name": "CosmeticTableOpen",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cosmetic_table_open",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/procedures/CosmeticTableOpenProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "UpdateItemName",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "update_item_name",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/procedures/UpdateItemNameProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "guistate",
+            "type": "map"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BlockChangeItemNameCom",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_change_item_name_com",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/command/BlockChangeItemNameComCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "BlockChangeItemName",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_change_item_name",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/decoratio/procedures/BlockChangeItemNameProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "cosmeticTablePosX",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "cosmeticTablePosY",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "cosmeticTablePosZ",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/axe": [
+      "~CUSTOM:CosmeticTable"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "ru_ru": {
+      "block.decoratio.cosmetic_table": "Косметический Стол",
+      "item.decoratio.appearence_poison": "Облик \"Яд\"",
+      "item.decoratio.appearence_shadow": "Облик \"Тень\"",
+      "item.decoratio.appearence_burn": "Облик \"Горение\"",
+      "gui.decoratio.cosmetic_table_gui.name": "",
+      "item.decoratio.appearence_smither": "Облик \"Кузнец\"",
+      "item.decoratio.appearence_alchemist": "Облик \"Алхимик\"",
+      "item.decoratio.appearence_enchanter": "Облик \"Маг\""
+    },
+    "en_us": {
+      "block.decoratio.cosmetic_table": "Cosmetic Table",
+      "item.decoratio.appearence_poison": "Appearence \"Poison\"",
+      "item.decoratio.appearence_shadow": "Appearence \"Shadow\"",
+      "item.decoratio.appearence_burn": "Appearence \"Burn\"",
+      "gui.decoratio.cosmetic_table_gui.name": "",
+      "item.decoratio.appearence_smither": "Appearence \"Smither\"",
+      "item.decoratio.appearence_alchemist": "Appearence \"Alchemist\"",
+      "item.decoratio.appearence_enchanter": "Appearence \"Enchanter\""
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "decoratio",
+    "modName": "Decoratio",
+    "version": "1.0.0",
+    "author": "TimLo, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.decoratio"
+  },
+  "mcreatorVersion": 202400232117
+}

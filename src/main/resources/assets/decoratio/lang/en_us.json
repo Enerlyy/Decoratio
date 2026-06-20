@@ -1,0 +1,11 @@
+{
+  "gui.decoratio.cosmetic_table_gui.disabled": "",
+  "block.decoratio.cosmetic_table": "Cosmetic Table",
+  "item.decoratio.appearence_poison": "Appearence \"Poison\"",
+  "item.decoratio.appearence_shadow": "Appearence \"Shadow\"",
+  "item.decoratio.appearence_burn": "Appearence \"Burn\"",
+  "gui.decoratio.cosmetic_table_gui.name": "",
+  "item.decoratio.appearence_smither": "Appearence \"Smither\"",
+  "item.decoratio.appearence_alchemist": "Appearence \"Alchemist\"",
+  "item.decoratio.appearence_enchanter": "Appearence \"Enchanter\""
+}

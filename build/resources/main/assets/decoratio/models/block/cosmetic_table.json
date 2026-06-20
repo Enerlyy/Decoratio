@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "decoratio:block/cosmetic_table_bottom",
+    "up": "decoratio:block/cosmetic_table_top",
+    "north": "decoratio:block/cosmetic_table_side",
+    "east": "decoratio:block/cosmetic_table_side",
+    "south": "decoratio:block/cosmetic_table_side",
+    "west": "decoratio:block/cosmetic_table_side",
+    "particle": "decoratio:block/cosmetic_table_bottom"
+  },
+  "render_type": "solid"
+}
